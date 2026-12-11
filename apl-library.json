@@ -1,0 +1,20 @@
+{
+  "name": "spsdk_pyocd",
+  "package": "spsdk-pyocd",
+  "version": "1.0.0",
+  "title": "مكتبة spsdk_pyocd للغة APL",
+  "description": "مكتبة spsdk_pyocd للغة APL. كلمات عربية للغة APL تلف حزمة spsdk_pyocd.",
+  "entry": "spsdk_pyocd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "spsdk-pyocd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "spsdk_pyocd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-spsdk_pyocd"
+}
